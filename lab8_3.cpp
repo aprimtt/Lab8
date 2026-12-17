@@ -2,7 +2,16 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	char before;
+	if(x == 'A'){
+		before = 'Z';
+	} else if(x > 'Z' || x < 'A'){
+		before = '0';
+	} else {
+		before = x-1;
+	}
+
+	return before;
 }
 
 int main(){
